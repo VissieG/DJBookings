@@ -5,26 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page not found | DJ Vissie G</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#050806">
+<meta name="theme-color" content="#0c0f0d">
 <link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=20261008">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261204">
 </head>
 <body>
 
-<header id="hdr">
-  <a class="brand" href="/">VISSIE<b> G</b></a>
-  <nav class="nav"><a class="nav-link" href="/">Home</a><a class="nav-link" href="/videos">Videos</a></nav>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="DJ Vissie G, home">VISSIE<b> G</b></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="/#events">Events</a>
+      <a href="/#weddings">Weddings</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#music">Music</a>
+      <a href="/#faq">FAQ</a>
+      <a href="/videos">Videos</a>
+      <a class="btn btn-solid" href="/#book">Book now</a>
+    </nav>
+  </div>
 </header>
 
-<section class="g-hero" style="min-height:80vh;display:flex;flex-direction:column;justify-content:center">
-  <div class="lbl">// 404</div>
-  <h1>Wrong track</h1>
-  <p>That page isn&rsquo;t on the playlist. Head back to the main floor.</p>
-  <p class="more"><a class="btn-solid" href="/">Back to the home page</a></p>
-</section>
+<main>
+<div class="page-hero dark" style="min-height:70vh;display:flex;align-items:center">
+  <div class="wrap">
+    <div class="eyebrow">404</div>
+    <h1>Wrong <em>track</em></h1>
+    <p class="lead">That page isn&rsquo;t on the playlist. Head back to the main floor.</p>
+    <div class="btns"><a class="btn btn-solid" href="/">Back to the home page</a><a class="btn btn-line" href="/#book">Request a booking</a></div>
+  </div>
+</div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="/">VISSIE<b> G</b></a>
+        <p>DJ &amp; entertainment for weddings, parties and club nights. Music. Energy. Memories.</p>
+        <a class="btn btn-solid" href="/#book">Request a booking</a>
+      </div>
+      <div><h4>Explore</h4><ul><li><a href="/#events">Events</a></li><li><a href="/#weddings">Weddings</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/videos">Videos</a></li><li><a href="/#faq">FAQ</a></li></ul></div>
+      <div><h4>Areas</h4><ul><li>Centurion</li><li>Pretoria</li><li>Midrand</li><li>Johannesburg</li><li>Rest of Gauteng</li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="/#book">Booking form</a></li><li><a href="tel:+27794123031">079 412 3031</a></li><li>Centurion, Gauteng</li><li><a href="https://songrequest.visserai.co.za/">Request a song</a></li></ul></div>
+    </div>
+    <div class="copy"><span>&copy; 2026 DJ Vissie G</span><span>Centurion, Gauteng &middot; available to travel</span></div>
+  </div>
+</footer>
+<script src="/site.js?v=20261204"></script>
 
 </body>
 </html>

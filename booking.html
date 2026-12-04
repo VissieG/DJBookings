@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your booking | DJ Vissie G</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0c0f0d">
+<link rel="icon" type="image/png" sizes="48x48" href="/media/favicon-48.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=20261204">
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="DJ Vissie G, home">VISSIE<b> G</b></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="/#events">Events</a>
+      <a href="/#weddings">Weddings</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/videos">Videos</a>
+      <a class="btn btn-solid" href="/#book">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero dark">
+    <div class="wrap">
+      <div class="eyebrow">Your booking</div>
+      <h1 id="bkTitle" style="font-size:clamp(40px,6vw,72px)">Loading&hellip;</h1>
+      <p class="lead" id="bkLead"></p>
+    </div>
+  </div>
+
+  <section style="padding-top:48px">
+    <div class="wrap bk">
+      <div id="bkMissing" hidden>
+        <p class="lead">This booking link doesn&rsquo;t work. Open the link in your email again, or send a new request.</p>
+        <div class="btns"><a class="btn btn-solid" href="/#book">Request a booking</a></div>
+      </div>
+
+      <div id="bkBody" hidden>
+        <div class="bk-card">
+          <span class="bk-status" id="bkStatus"></span>
+          <dl class="bk-facts" id="bkFacts"></dl>
+        </div>
+
+        <h2 style="font-size:28px;margin:34px 0 16px">Messages</h2>
+        <ol class="thread" id="bkThread"></ol>
+
+        <form class="form" id="bkForm" novalidate>
+          <div class="form-error" id="bkError" role="alert"></div>
+          <div class="field"><label for="bkMsg">Send Vissie G a message</label><textarea id="bkMsg" maxlength="2000" placeholder="Questions, changes, or a yes to the quote"></textarea></div>
+          <button class="btn btn-solid" id="bkSend" type="submit">Send message</button>
+          <p class="fine">Keep this page&rsquo;s link: it&rsquo;s your private booking page. Replies also come to your email.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="copy" style="margin-top:0;border-top:0;padding-top:0"><span>&copy; 2026 DJ Vissie G</span><span>Centurion, Gauteng &middot; <a href="tel:+27794123031">079 412 3031</a></span></div>
+  </div>
+</footer>
+
+<script src="/site.js?v=20261204"></script>
+<script src="/booking.js?v=20261204"></script>
+</body>
+</html>
