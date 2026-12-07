@@ -82,7 +82,7 @@ section{padding:clamp(72px,10vw,120px) 0}
 .next-gig em{font-style:normal;color:var(--on-dark-2)}
 @media(max-width:860px){
   .hero .wrap{grid-template-columns:1fr;gap:40px}
-  .hero-pic{aspect-ratio:4/3;max-height:420px}
+  .hero-pic{aspect-ratio:4/5;max-height:72vh}
 }
 
 /* stat strip overlapping the hero */
@@ -112,7 +112,7 @@ section{padding:clamp(72px,10vw,120px) 0}
 .about .body p{color:var(--body);margin-bottom:18px}
 .about .body p b{color:var(--text)}
 .about-pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
-.about-pics img{border-radius:var(--r);aspect-ratio:3/4;object-fit:cover;width:100%}
+.about-pics img{border-radius:var(--r);aspect-ratio:3/4;object-fit:cover;width:100%;height:auto;display:block}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
 .facts div{border:1px solid var(--line);border-radius:var(--r);padding:16px}
 .facts b{display:block;font:800 32px/1 Archivo,Inter,sans-serif;color:var(--green)}
@@ -185,9 +185,9 @@ section{padding:clamp(72px,10vw,120px) 0}
 
 /* ---------- rig ---------- */
 .rig{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
-.rig img{border-radius:var(--r);width:100%;aspect-ratio:3/4;object-fit:cover}
+.rig img{border-radius:var(--r);width:100%;height:auto;display:block;aspect-ratio:3/4;object-fit:cover}
 .rig .cards{grid-template-columns:1fr}
-@media(max-width:860px){.rig{grid-template-columns:1fr}.rig img{aspect-ratio:4/3}}
+@media(max-width:860px){.rig{grid-template-columns:1fr}.rig img{aspect-ratio:4/5}}
 
 /* ---------- steps ---------- */
 .steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none}
@@ -277,7 +277,7 @@ fieldset.field{border:0}
 .ev-head span{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--green-dark)}
 .ev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;align-items:start}
 .ev-grid figure{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#000}
-.ev-grid video,.ev-grid img{width:100%;aspect-ratio:9/16;object-fit:contain;background:#000}
+.ev-grid video,.ev-grid img{width:100%;height:auto;display:block;aspect-ratio:9/16;object-fit:contain;background:#000}
 .ev-grid figure.wide{grid-column:span 2}
 .ev-grid figure.wide video{aspect-ratio:16/9}
 .ev-grid figcaption{background:#fff;padding:10px 14px;font-size:14px;color:var(--body)}
